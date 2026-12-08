@@ -1,0 +1,4 @@
+newAI/
+__pycache__/
+*.pyc
+.env
