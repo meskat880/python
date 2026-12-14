@@ -34,6 +34,6 @@ bad_payload = {
     # notice "url" is missing!
 }
 # print(parse_site(good_payload))
-print(parse_site(bad_payload))
+# print(parse_site(bad_payload))
 
 
